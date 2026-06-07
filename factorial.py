@@ -1,0 +1,13 @@
+# Function to calculate factorial using loop
+
+def factorial(num):
+    fact = 1
+    for i in range(1, num + 1):
+        fact = fact * i
+    return fact
+
+number = int(input("Enter a number: "))
+
+result = factorial(number)
+
+print("Factorial of", number, "is", result)
